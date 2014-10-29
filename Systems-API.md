@@ -1,3 +1,5 @@
+# `/systems`
+
 Internal methods and functionalities to keep GCore running smoothly. Includes synchronization, backup, health checks, and other functionalities used internally by the system.
 
 * `/systems/emails`
