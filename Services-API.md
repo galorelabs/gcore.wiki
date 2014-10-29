@@ -4,7 +4,7 @@ This is inteded to be a general-purpose utility API, to make store front develop
 
 [Okay, okay, so how do I use this?](https://api.gcore.galoretv.com/docs/services_how_to)
 
-* GET /services/countries
+* [GET /services/countries](#get-servicescountries)
 
 ## GET /services/countries
 ***Request***
