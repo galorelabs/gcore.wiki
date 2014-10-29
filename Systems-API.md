@@ -1,5 +1,11 @@
 Internal methods and functionalities to keep GCore running smoothly. Includes synchronization, backup, health checks, and other functionalities used internally by the system.
 
+* `/systems/emails`
+ * [POST /systems/emails](#post-systemsemails)
+* `/systems/locks`
+ * [POST /systems/locks](#)
+ * [DELETE /systems/locks](#)
+
 ### POST /systems/emails
 Send an email with "gcoreapi@gmail.com" as sender.
 
