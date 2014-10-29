@@ -16,6 +16,7 @@ Host: api.gcore.galoretv.com
 
 The GCORE API will then respond with the following HTTP response:
 
+```
 HTTP/1.1 200 OK
 x-GCore-Version: 0.99
 {
@@ -33,12 +34,15 @@ x-GCore-Version: 0.99
         }
     }
 }
+```
 
 See the Authentication Protocol section for more information on loggin in and subsequent authentication.
 To modifiy the status of a product, issue the following HTTP message. The example below sets the status of the product to 0, which disables the product.
 See the Authentication Protocol section on what to place in the Authorization header.
 
+```
 PUT /product/4 HTTP/1.1
 Host: api.gcore.galoretv.com
 Authorization: 528ea86a1d9178075b4f02af:50a1b361defa50533acc33f8f129458c4178c5da
 {"status": 0}
+```
