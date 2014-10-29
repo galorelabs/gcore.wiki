@@ -8,9 +8,10 @@ The GCORE API (Also known as Operations Management System or OMS) is a sessionle
 To login via the GCORE API, issue the HTTP message below from any HTTP 1.1-compliant client available.
 Note: if you are developing using Google Chrome, the REST Console is a good tool to play around and experiment with GCORE API.
 
-`POST /session HTTP/1.1`
-`Host: api.gcore.galoretv.com`
-`{"username":"supplier@galoretv.com", "password":"supplier"}`
+```POST /session HTTP/1.1
+ Host: api.gcore.galoretv.com
+ {"username":"supplier@galoretv.com", "password":"supplier"}
+```
 
 The GCORE API will then respond with the following HTTP response:
 
