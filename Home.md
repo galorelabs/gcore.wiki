@@ -9,12 +9,15 @@ First and foremost, you must obtain either one of the following through your fri
 * username & password combination
 * API Key & API secret combination
 
-To login via the GCORE API, issue the HTTP message below from any HTTP 1.1-compliant client available.
-If you are developing using Google Chrome and you are not very familiar interfacing with a RESTful API, the [Postman Rest Client](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en) application is a good tool to play around and experiment with.
+If you are not very familiar interfacing with a RESTful API, the [Postman Rest Client](https://chrome.google.com/webstore/detail/postman-rest-client/fdmmgilgnpjigdojojpjoooidkmcomcm?hl=en) Google Chrome App is a good tool to play around and experiment with.
+
+If you want to use the _username & password combination_, issue the HTTP message below: 
 
 ```
 POST /session HTTP/1.1
 Host: api.gcore.galoretv.com
+Accept: application/json
+Content-Type: application/json
 {"username":"supplier@galoretv.com", "password":"supplier"}
 ```
 
@@ -35,20 +38,22 @@ x-GCore-Version: 0.99
             "display_name": "Supplier",
             "email": "supplier@galoretv.com",
             "last_reset_date": "2013-11-10 02:36:13",
-            "secret_token": "e1a3984988722844ea9f2881fa5186eecec02d57",
+            "secret_token": "f1a3984988722844ea9f2881fa5186eecec02d57",
             "id": "53b38af3b51fa98276550281"
         }
     }
 }
 ```
 
-See the Authentication Protocol section for more information on loggin in and subsequent authentication.
-To modifiy the status of a product, issue the following HTTP message. The example below sets the status of the product to 0, which disables the product.
-See the Authentication Protocol section on what to place in the Authorization header.
+For any succeeding operations, you will need an _Authorization string_. 
+* If you are using the _username & password combination_, your Authorization string is `id:secret_token` that you obtained from logging in. So from the log in above, the Authorization string is `53b38af3b51fa98276550281:f1a3984988722844ea9f2881fa5186eecec02d57`. Note that the `secret_token` changes every login.
+* If you are using the API Key & API secret combination, then your Authorization string is simply `api_key:api_secret`, and need not go through the log-in process.
 
+
+The sample API call below demonstrates the need to add the Authorization string as an HTTP header in subsequent GCore API calls.
 ```
-PUT /product/4 HTTP/1.1
+GET /stores/bakeshop/catalog_products HTTP/1.1
 Host: api.gcore.galoretv.com
+Accept: application/json
 Authorization: 528ea86a1d9178075b4f02af:50a1b361defa50533acc33f8f129458c4178c5da
-{"status": 0}
 ```
