@@ -112,3 +112,5 @@ x-GCore-Version: 0.99
     "message": "You must log-in to access this feature."
 }
 ```
+
+Next: [[Input and Output Specifications]]
