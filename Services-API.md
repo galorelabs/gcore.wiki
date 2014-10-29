@@ -44,3 +44,6 @@ x-GCore-Version: 0.99
 ...
 ]
 ```
+
+## GET /services/provinces/country_id/[country_id]
+## GET /services/cities/province_id/[province_id]
