@@ -9,7 +9,7 @@ This is inteded to be a general-purpose utility API, to make store front develop
 * [GET /services/cities/province_id/[province_id]](#get-servicescitiesprovince_idprovince_id)
 
 
-## GET /services/countries
+### GET /services/countries
 ***Request***
 ```
 GET /services/countries HTTP/1.1
@@ -45,5 +45,19 @@ x-GCore-Version: 0.99
 ]
 ```
 
-## GET /services/provinces/country_id/[country_id]
-## GET /services/cities/province_id/[province_id]
+### GET /services/provinces/country_id/[country_id]
+***URL Parameters***
+* *country_id* - The associated [country code](http://countrycode.org/) of a particular country.
+ 
+***Request***
+***Response***
+
+### GET /services/cities/province_id/[province_id]
+***URL Parameters***
+***Request***
+***Response***
+
+### GET /services/barangays/city_id/[city_id]
+***URL Parameters***
+***Request***
+***Response***
