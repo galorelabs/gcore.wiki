@@ -4,7 +4,7 @@ Internal methods and functionalities to keep GCore running smoothly. Includes sy
  * [POST /systems/emails](#post-systemsemails)
 * `/systems/locks`
  * [POST /systems/locks](#post-systemslocks)
- * [DELETE /systems/locks](#)
+ * [DELETE /systems/locks](#delete-systemslocksname)
 
 ### POST /systems/emails
 Send an email with "gcoreapi@gmail.com" as sender.
