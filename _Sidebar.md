@@ -4,6 +4,7 @@
 * Orders API
 * Inventory API
 * Products API
+* Connectors API
 * Reports API
 * [Systems API](https://github.com/galorelabs/gcore/wiki/Systems-API)
 * [Services API](https://github.com/galorelabs/gcore/wiki/Services-API)
