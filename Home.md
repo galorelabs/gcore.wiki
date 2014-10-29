@@ -1,5 +1,5 @@
 # What is GCore?
-GCore is a cloud-based retail platform developed by [Galore Labs](#http://www.galoretv.com). The goal is to provide a retail back-end platform where any technology, be it a store front, an inventory system, analytic system, or payment gateway can connect and integrate with by following simple specifications.
+GCore is a cloud-based retail platform developed by [Galore Labs](http://www.galoretv.com). The goal is to provide a retail back-end platform where any technology, be it a store front, an inventory system, analytic system, or payment gateway can connect and integrate with by following simple specifications.
 
 # Technological Overview
 The GCORE API is a _sessionless RESTful API_ that acccepts _JSON-encoded string input_, and outputs a _JSON-encoded string_.
