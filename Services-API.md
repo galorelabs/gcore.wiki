@@ -5,6 +5,9 @@ This is inteded to be a general-purpose utility API, to make store front develop
 [Okay, okay, so how do I use this?](https://api.gcore.galoretv.com/docs/services_how_to)
 
 * [GET /services/countries](#get-servicescountries)
+* GET /services/provinces/country_id/[country_id]
+* GET /services/cities/province_id/[province_id]
+
 
 ## GET /services/countries
 ***Request***
