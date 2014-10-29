@@ -14,7 +14,7 @@ If you are not very familiar interfacing with a RESTful API, the [Postman Rest C
 
 If you want to use the _username & password combination_, issue the HTTP message below: 
 
-**Request**
+***Request***
 ```
 POST /session HTTP/1.1
 Host: api.gcore.galoretv.com
@@ -25,7 +25,7 @@ Content-Type: application/json
 
 The GCORE API will then respond with the following HTTP response:
 
-**Response**
+***Response***
 ```
 HTTP/1.1 200 OK
 x-GCore-Version: 0.99
@@ -53,14 +53,14 @@ x-GCore-Version: 0.99
 ## Step 2: Do your thing
 The sample API call below demonstrates the need to add the Authorization string as an HTTP header in subsequent GCore API calls.
 
-**Request**
+***Request***
 ```
 GET /stores/bakeshop/catalog_products HTTP/1.1
 Host: api.gcore.galoretv.com
 Accept: application/json
 Authorization: 53b38af3b51fa98276550281:f1a3984988722844ea9f2881fa5186eecec02d57
 ```
-**Response**
+***Response***
 ```
 HTTP/1.1 200 OK
 x-GCore-Version: 0.99
@@ -104,7 +104,7 @@ x-GCore-Version: 0.99
 
 If you fail to provide any Authorization string, or if you provided the wrong Authorization string, this is what you will see:
 
-**Response**
+***Response***
 ```
 HTTP/1.1 401 Unauthorized
 x-GCore-Version: 0.99
