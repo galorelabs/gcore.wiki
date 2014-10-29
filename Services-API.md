@@ -6,7 +6,7 @@ This is inteded to be a general-purpose utility API, to make store front develop
 
 * [GET /services/countries](#get-servicescountries)
 * [GET /services/provinces/country_id/[country_id]](#get-servicesprovincescountry_idcountry_id)
-* GET /services/cities/province_id/[province_id]
+* [GET /services/cities/province_id/[province_id]](##get-servicescitiesprovince_idprovince_id)
 
 
 ## GET /services/countries
