@@ -1,3 +1,4 @@
+# `/services`
 The Special Services API is a publicly-accessible API. This means that the user **need not be authenticated** to be able to access the API's in this module.
 
 This is inteded to be a general-purpose utility API, to make store front development faster, easier, and more standardized.
