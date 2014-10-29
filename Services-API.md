@@ -15,7 +15,6 @@ This is inteded to be a general-purpose utility API, to make store front develop
 GET /services/countries HTTP/1.1
 Host: api.gcore.galoretv.com
 Accept: application/json
-Content-Type: application/json
 ```
 ***Response***
 ```
@@ -40,24 +39,53 @@ x-GCore-Version: 0.99
         "longitude": null,
         "name": "Afghanistan",
         "numeric_code": 4
-    }
+    },
 ...
 ]
 ```
 
 ### GET /services/provinces/country_id/[country_id]
 ***URL Parameters***
-* *country_id* - The associated [country code](http://countrycode.org/) of a particular country.
- 
-***Request***
-***Response***
+* ***country_id*** - The associated [country code](http://countrycode.org/) of a particular country. 
 
+***Request***
+```
+GET /services/provinces/country_id/63 HTTP/1.1
+Host: api.gcore.galoretv.com
+Accept: application/json
+```
+***Response***
+```
+HTTP/1.1 200 OK
+x-GCore-Version: 0.99
+[
+    {
+        "country_id": 63,
+        "latitude": 17.5833,
+        "longitude": 120.75,
+        "name": "Abra",
+        "province_id": "ABRA"
+    },
+    {
+        "country_id": 63,
+        "latitude": 9.1667,
+        "longitude": 125.5,
+        "name": "Agusan del Norte",
+        "province_id": "AGUSANDELNORTE"
+    },
+...
+]
+```
 ### GET /services/cities/province_id/[province_id]
 ***URL Parameters***
+
 ***Request***
+
 ***Response***
 
 ### GET /services/barangays/city_id/[city_id]
 ***URL Parameters***
+
 ***Request***
+
 ***Response***
