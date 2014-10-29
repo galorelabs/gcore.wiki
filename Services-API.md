@@ -14,6 +14,8 @@ Content-Type: application/json
 ```
 ***Response***
 ```
+HTTP/1.1 200 OK
+x-GCore-Version: 0.99
 [
     {
         "country_id": 93,
