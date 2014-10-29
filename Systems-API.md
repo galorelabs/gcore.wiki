@@ -16,6 +16,7 @@ Send an email with "gcoreapi@gmail.com" as sender.
 
 ***Request***
 ```
+POST /systems/emails HTTP/1.1
 Authorization: AUTHORIZATION_STRING
 Content-Type: application/json
 Accept: application/json
@@ -28,7 +29,7 @@ Accept: application/json
 
 ***Response***
 ```
-200 (OK)
+HTTP/1.1 200 OK
 Content-Type: application/json
 X-GCore-Version: 0.99
 {"message":"Email  successfully sent."}
@@ -43,6 +44,7 @@ Creates a lock that expires after a specified number of time. This lock may be u
 
 ***Request***
 ```
+POST /systems/locks HTTP/1.1
 Authorization: AUTHORIZATION_STRING
 Content-Type: application/json
 Accept: application/json
@@ -54,8 +56,30 @@ Accept: application/json
 
 ***Response***
 ```
-200 (OK)
+HTTP/1.1 200 OK
 Content-Type: application/json
 X-GCore-Version: 0.99
 {"lock_obtained":true}
+```
+
+### DELETE /systems/locks/[name]
+Delete a lock. This is done when a script that needs exclusive access to a resource has finished.
+
+***URL Parameters***
+* ***name*** -	Name of the lock. Example: `products_sync_magento_to_gcore`
+
+***Request***
+```
+DELETE /systems/locks/products_sync_magento_to_gcore HTTP/1.1
+Authorization: AUTHORIZATION_STRING
+Content-Type: application/json
+Accept: application/json
+```
+
+***Response***
+```
+200 (OK)
+Content-Type: application/json
+X-GCore-Version: 0.99
+{"lock_removed":true}
 ```
