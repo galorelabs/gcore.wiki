@@ -1,0 +1,39 @@
+The Special Services API is a publicly-accessible API. This means that the user **need not be authenticated** to be able to access the API's in this module.
+
+This is inteded to be a general-purpose utility API, to make store front development faster, easier, and more standardized.
+
+[Okay, okay, so how do I use this?](https://api.gcore.galoretv.com/docs/services_how_to)
+
+## GET /services/countries
+***Request***
+```
+GET /services/countries HTTP/1.1
+Host: api.gcore.galoretv.com
+Accept: application/json
+Content-Type: application/json
+```
+***Response***
+```
+[
+    {
+        "country_id": 93,
+        "latitude": null,
+        "longitude": null,
+        "name": "Afghanistan"
+    },
+    {
+        "country_id": 0,
+        "dial_code": 93,
+        "iso2_code": "AF",
+        "iso3_code": "AFG",
+        "latitude": null,
+        "lbc_ib_zone": "G",
+        "lbc_ob_zone": "G",
+        "lbc_transit_time": 4,
+        "longitude": null,
+        "name": "Afghanistan",
+        "numeric_code": 4
+    }
+...
+]
+```
