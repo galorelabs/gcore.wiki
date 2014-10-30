@@ -1,6 +1,6 @@
 * [Home](https://github.com/galorelabs/gcore/wiki)
 * [Input and Output Specifications](https://github.com/galorelabs/gcore/wiki/Input-and-Output-Specifications)
-* Stores API
+* [Stores API](https://github.com/galorelabs/gcore/wiki/Stores-API)
 * Orders API
 * Inventory API
 * Products API
