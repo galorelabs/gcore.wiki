@@ -302,17 +302,14 @@ Create sales order.
   * "qty_refunded": 0,
   * "qty_shipped": 0,
   * "sale_price": null,
-        "sku": "SKU",
-        "status": null,
-        "tax": 0.00,
-        "variant": null
-      }
-    ],
-    "addresses_attributes": (Array)
-      {
-        "address_type": "billing",
-        "city": "Manila",
-        "company": null,
+  * "sku": "SKU",
+  * "status": null,
+  * "tax": 0.00,
+  * "variant": null
+* "addresses_attributes": (Array) This attribute contains two objects only. The first object describes the billing address, while the second object describes the shipping address.
+  * "address_type": "billing",
+  * "city": "Manila",
+  * "company": null,
         "country_id": "PH",
         "email": "you@email.com",
         "firstname": "John",
