@@ -261,3 +261,87 @@ X-GCore-Version: 0.99
 ...
 ]
 ```
+
+### POST `/stores/[store_front]/sales_orders`
+Create sales order.
+
+***URL Parameters***
+* ***store_front*** - Store Front ID.
+
+***Body Parameters***
+* "created_at": "2014-06-10 06:54:31 UTC",
+* "flagged": false,
+* "order_comments_attributes": 
+ * "avatar": null,
+ * "comment": "your comment",
+ * "created_at": "2014-06-11 06:54:36 UTC",
+ * "email": "me@email.com",
+ * "is_customer_notified": "2",
+ * "is_visible_on_front": "0",
+ * "name": "me",
+ * "status": "invoiced"
+* "order_number": "10101010101",
+* "order_total_attributes": {
+ * "discount_total": 0.00,
+ * "grand_total": 444.00,
+ * "subtotal": 440.00,
+ * "tax_total": 4.00
+    },
+    "payment_attributes": {
+      "amount": 444.00,
+      "method": "paypal_express"
+    },
+    "status": "verified",
+    "store_id": "store ID",
+    "order_items_attributes": [
+      {
+        "gift_wrap": null,
+        "name": "product name",
+        "original_price": 165.00,
+        "product_id": "600",
+        "qty_canceled": 0,
+        "qty_invoiced": 0,
+        "qty_ordered": 1,
+        "qty_refunded": 0,
+        "qty_shipped": 0,
+        "sale_price": null,
+        "sku": "SKU",
+        "status": null,
+        "tax": 0.00,
+        "variant": null
+      }
+    ],
+    "addresses_attributes": [
+      {
+        "address_type": "billing",
+        "city": "Manila",
+        "company": null,
+        "country_id": "PH",
+        "email": "you@email.com",
+        "firstname": "John",
+        "lastname": "Doe",
+        "middlename": null,
+        "postcode": "1004",
+        "prefix": null,
+        "region": "Metro Manila",
+        "street": "Street",
+        "suffix": null,
+        "telephone": "87001010"
+      },
+      {
+        "address_type": "shipping",
+        "city": "Manila",
+        "company": null,
+        "country_id": "PH",
+        "email": "you@email.com",
+        "firstname": "John",
+        "lastname": "Doe",
+        "middlename": null,
+        "postcode": "1004",
+        "prefix": null,
+        "region": "Metro Manila",
+        "street": "Street",
+        "suffix": null,
+        "telephone": "87001010"
+      }
+    ]
