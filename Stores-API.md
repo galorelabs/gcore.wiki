@@ -37,3 +37,227 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
 ***Query Parameters***
 * ***limit*** - The maximum number of entries that the API will return. You may use -1 to remove this limit, but use this at your own risk, as this may be prone to timeout on large data sets. Optional. Default: 100
 * ***page*** - Used in pagination to group the result set in groups of limit. If page exceeded the available pagination, the API will return an empty array. Optional. Default: 1
+
+***Request***
+```
+GET /stores/cudsly/sales_orders?page=2&limit=3 HTTP/1.1
+Host: api.gcore.galoretv.com
+Accept: application/json
+Authorization: AUTHORIZATION_STRING
+```
+
+***Response***
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-GCore-Version: 0.99
+
+    {
+        "_id": {
+            "$oid": "544495d069702d7cdb000000"
+        },
+        "order_number": "100002632",
+        "store_id": "cudsly",
+        "updated_at": "2014-10-20T05:24:01.500Z",
+        "created_at": "2014-10-20T04:55:38.000Z",
+        "status": "picklisted",
+        "entity_id": "2538",
+        "base_discount_amount": "0.0000",
+        "base_grand_total": "3569.2500",
+        "base_shipping_amount": "0.0000",
+        "base_shipping_tax_amount": "0.0000",
+        "base_subtotal": "3569.2500",
+        "base_tax_amount": "0.0000",
+        "discount_amount": "0.0000",
+        "grand_total": "3569.2500",
+        "shipping_amount": "0.0000",
+        "shipping_tax_amount": "0.0000",
+        "store_to_order_rate": "1.0000",
+        "subtotal": "3569.2500",
+        "tax_amount": "0.0000",
+        "base_shipping_discount_amount": "0.0000",
+        "base_subtotal_incl_tax": "3569.2500",
+        "shipping_discount_amount": "0.0000",
+        "subtotal_incl_tax": "3569.2500",
+        "base_currency_code": "PHP",
+        "store_currency_code": "PHP",
+        "shipping_incl_tax": "0.0000",
+        "remote_ip": "172.31.4.59",
+        "store_name": "Main Website\nMain Website Store\nDefault Store View",
+        "payment_method": "cashondelivery",
+        "shipping_description": "Standard",
+        "order_items": [
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb010000"
+                },
+                "item_id": "13205",
+                "sku": "CUAV01NCEBMMX-3Z7",
+                "name": "Soothing Relief Diaper Rash Cream (Fragrance Free) ",
+                "original_price": "440.0000",
+                "qty_canceled": 0,
+                "qty_invoiced": 3,
+                "qty_ordered": 3,
+                "qty_refunded": 0,
+                "qty_shipped": 0,
+                "price": "440.0000",
+                "base_price": "440.0000",
+                "base_original_price": "440.0000",
+                "tax_percent": "0.0000",
+                "tax_amount": "0.0000",
+                "base_tax_amount": "0.0000",
+                "discount_amount": "0.0000",
+                "base_discount_amount": "0.0000",
+                "row_total": "1320.0000",
+                "base_row_total": "1320.0000",
+                "price_incl_tax": "440.0000",
+                "base_price_incl_tax": "440.0000",
+                "row_total_incl_tax": "1320.0000",
+                "base_row_total_incl_tax": "1320.0000"
+            },
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb020000"
+                },
+                "item_id": "13206",
+                "parent_item_id": "13205",
+                "sku": "CUAV01NCEBMMX-3Z7",
+                "name": "Soothing Relief Diaper Rash Cream (Fragrance Free) ",
+                "original_price": "0.0000",
+                "qty_canceled": 0,
+                "qty_invoiced": 12,
+                "qty_ordered": 3,
+                "qty_refunded": 0,
+                "qty_shipped": 0,
+                "price": "0.0000",
+                "base_price": "0.0000",
+                "tax_percent": "0.0000",
+                "tax_amount": "0.0000",
+                "base_tax_amount": "0.0000",
+                "discount_amount": "0.0000",
+                "base_discount_amount": "0.0000",
+                "row_total": "0.0000",
+                "base_row_total": "0.0000"
+            },
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb030000"
+                },
+                "item_id": "13207",
+                "sku": "CUBO01NC4AKBS-ONE",
+                "name": "Gentle Saline Wipes Grape Scent Canister (90 count) ",
+                "original_price": "749.7500",
+                "qty_canceled": 0,
+                "qty_invoiced": 2,
+                "qty_ordered": 3,
+                "qty_refunded": 0,
+                "qty_shipped": 0,
+                "price": "749.7500",
+                "base_price": "749.7500",
+                "base_original_price": "749.7500",
+                "tax_percent": "0.0000",
+                "tax_amount": "0.0000",
+                "base_tax_amount": "0.0000",
+                "discount_amount": "0.0000",
+                "base_discount_amount": "0.0000",
+                "row_total": "2249.2500",
+                "base_row_total": "2249.2500",
+                "price_incl_tax": "749.7500",
+                "base_price_incl_tax": "749.7500",
+                "row_total_incl_tax": "2249.2500",
+                "base_row_total_incl_tax": "2249.2500"
+            },
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb040000"
+                },
+                "item_id": "13208",
+                "parent_item_id": "13207",
+                "sku": "CUBO01NC4AKBS-ONE",
+                "name": "Gentle Saline Wipes, 90-count, Fresh Scent Canister",
+                "original_price": "0.0000",
+                "qty_canceled": 0,
+                "qty_invoiced": 12,
+                "qty_ordered": 3,
+                "qty_refunded": 0,
+                "qty_shipped": 0,
+                "price": "0.0000",
+                "base_price": "0.0000",
+                "tax_percent": "0.0000",
+                "tax_amount": "0.0000",
+                "base_tax_amount": "0.0000",
+                "discount_amount": "0.0000",
+                "base_discount_amount": "0.0000",
+                "row_total": "0.0000",
+                "base_row_total": "0.0000"
+            }
+        ],
+        "addresses": [
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb050000"
+                },
+                "address_type": "billing",
+                "firstname": "Test",
+                "lastname": "GCore",
+                "city": "Binan City",
+                "region": "Laguna",
+                "postcode": "4024",
+                "street": "121",
+                "email": "maica.albarando@galoretv.com",
+                "telephone": "09274164141",
+                "country_id": "PH"
+            },
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb060000"
+                },
+                "address_type": "shipping",
+                "firstname": "Test",
+                "lastname": "GCore",
+                "city": "Binan City",
+                "region": "Laguna",
+                "postcode": "4024",
+                "street": "121",
+                "email": "maica.albarando@galoretv.com",
+                "telephone": "09274164141",
+                "country_id": "PH"
+            }
+        ],
+        "order_comments": [
+            {
+                "_id": {
+                    "$oid": "544495d069702d7cdb070000"
+                },
+                "created_at": "2014-10-20T04:55:39.000Z",
+                "is_customer_notified": "1",
+                "is_visible_on_front": "0",
+                "status": "pending"
+            },
+            {
+                "_id": {
+                    "$oid": "544495f169702d7d71000000"
+                },
+                "created_at": "2014-10-20T04:56:16.000Z",
+                "is_customer_notified": "1",
+                "is_visible_on_front": "0",
+                "status": "pending"
+            },
+            {
+                "_id": {
+                    "$oid": "5444b3a969702d2821000000"
+                },
+                "created_at": "2014-10-20T07:03:00.000Z",
+                "is_visible_on_front": "0",
+                "comment": "[Galore/Extapi]:",
+                "status": "picklisted"
+            }
+        ],
+        "base_total_paid": "2819.5000",
+        "total_paid": "2819.5000",
+        "base_total_due": "749.7500",
+        "total_due": "749.7500"
+    },
+...
+]
+```
