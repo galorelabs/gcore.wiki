@@ -5,7 +5,7 @@ The Stores API allows connectivity of online store fronts to GCore. These store 
 For this to be used properly, you must have a Store Front ID (`store_front`), which you can obtain from your friendly neighborhood GCore Administrators.
 
 
-* `/stores/[store_front]/catalog_products` 
+* `/stores/[store_front]/catalog_products`. This is equivalent to the [Products API](#), but with access limited only to the particular store front. 
  * GET `/stores/[store_front]/catalog_products`
  * POST `/stores/[store_front]/catalog_products`
  * GET `/stores/[store_front]/catalog_products/[uid]`
@@ -14,7 +14,7 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * PUT `/stores/[store_front]/catalog_products/[mode]?mode=sku`
  * DELETE `/stores/[store_front]/catalog_products/[uid]`
  * DELETE `/stores/[store_front]/catalog_products/[mode]?mode=sku`
-* `/stores/[store_front]/products`
+* `/stores/[store_front]/products`. This is equivalent to the [Products API](#), but with access limited only to the particular store front.
  * GET `/stores/[store_front]/products`
  * POST `/stores/[store_front]/products`
  * GET `/stores/[store_front]/products/[uid]`
@@ -23,7 +23,7 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * PUT `/stores/[store_front]/products/[mode]?mode=sku`
  * DELETE `/stores/[store_front]/catalog_products/[uid]`
  * DELETE `/stores/[store_front]/catalog_products/[mode]?mode=sku`
-* `/stores/[store_front]/sales_orders`
+* `/stores/[store_front]/sales_orders`. This is equivalent to the [Orders API](#), but with access limited only to the particular store front.
  * [GET `/stores/[store_front]/sales_orders`](#get-storesstore_frontsales_orders)
  * [POST `/stores/[store_front]/sales_orders`](#post-storesstore_frontsales_orders)
  * [GET `/stores/[store_front]/sales_orders/[order_number]`](#get-storesstore_frontsales_ordersorder_number) 
