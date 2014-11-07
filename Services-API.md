@@ -10,7 +10,7 @@ This is inteded to be a general-purpose utility API, to make store front develop
 * [GET /services/cities/province_id/[province_id]](#get-servicescitiesprovince_idprovince_id)
 
 ## Related Development Tools
-* [gcore-services.js](http://cdn.galoretv.com/gcore-services-1.2.0.js) - A thin JavaScript helper to have any location-related dropdowns lookup to the GCore Services API. [How do I use this?](http://api.gcore.galoretv.com/docs/services_how_to)
+* [gcore-services.js](http://cdn.galoretv.com/gcore-services-1.2.0.js) - A thin JavaScript helper to have any location-related dropdowns lookup to the GCore Services API. See guides below on and off you go in 3 minutes.
 
 ### How do I populate an empty dropdown with provinces?
 * Code (http://jsfiddle.net/ardeeram/uLnkf68x)
