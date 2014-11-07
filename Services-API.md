@@ -12,7 +12,9 @@ This is inteded to be a general-purpose utility API, to make store front develop
 ## Related Development Tools
 * [gcore-services.js](http://cdn.galoretv.com/gcore-services-1.2.0.js) - A thin JavaScript helper to have any location-related dropdowns lookup to the GCore Services API. [How do I use this?](http://api.gcore.galoretv.com/docs/services_how_to)
 
-(http://jsfiddle.net/3wd2fuuj/embedded/result/)
+## How do I populate an empty dropdown with provinces?
+* Code (http://jsfiddle.net/3wd2fuuj)
+* Result (http://jsfiddle.net/3wd2fuuj/embedded/result)
 
 ### GET /services/countries
 ***Request***
