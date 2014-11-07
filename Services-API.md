@@ -12,11 +12,11 @@ This is inteded to be a general-purpose utility API, to make store front develop
 ## Related Development Tools
 * [gcore-services.js](http://cdn.galoretv.com/gcore-services-1.2.0.js) - A thin JavaScript helper to have any location-related dropdowns lookup to the GCore Services API. See guides below on and off you go in 3 minutes.
 
-### How do I populate an empty dropdown with provinces?
+### _How do I populate an empty dropdown with provinces?_
 * Code (http://jsfiddle.net/ardeeram/uLnkf68x)
 * Result (http://jsfiddle.net/ardeeram/uLnkf68x/embedded/result)
 
-### How do I populate an empty dropdown with provinces, with cities on another dropdown?
+### _How do I populate an empty dropdown with provinces, with cities on another dropdown?_
 * Code (http://jsfiddle.net/ardeeram/9gk6bk7a)
 * Result (http://jsfiddle.net/ardeeram/9gk6bk7a/embedded/result)
 
