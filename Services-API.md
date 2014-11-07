@@ -3,12 +3,14 @@ The Special Services API is a publicly-accessible API. This means that the user 
 
 This is inteded to be a general-purpose utility API, to make store front development faster, easier, and more standardized.
 
-[Okay, okay, so how do I use this?](https://api.gcore.galoretv.com/docs/services_how_to)
+
 
 * [GET /services/countries](#get-servicescountries)
 * [GET /services/provinces/country_id/[country_id]](#get-servicesprovincescountry_idcountry_id)
 * [GET /services/cities/province_id/[province_id]](#get-servicescitiesprovince_idprovince_id)
 
+## Related Development Tools
+* [gcore-services.js](http://cdn.galoretv.com/gcore-services-1.2.0.js) - A thin JavaScript helper to have any location-related dropdowns lookup to the GCore Services API. [How do I use this?](http://api.gcore.galoretv.com/docs/services_how_to)
 
 ### GET /services/countries
 ***Request***
