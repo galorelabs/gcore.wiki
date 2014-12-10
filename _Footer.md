@@ -1,0 +1,1 @@
+Questions? Spotted a documentation error? Or just want to say hi? Please leave a message at [https://github.com/galorelabs/gcore/issues], and we'll get back to you as soon as we can. :)
