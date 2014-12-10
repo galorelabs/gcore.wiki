@@ -29,6 +29,11 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * [GET `/stores/[store_front]/sales_orders/[order_number]`](#get-storesstore_frontsales_ordersorder_number) 
  * [PUT `/stores/[store_front]/sales_orders/[order_number]`](#put-storesstore_frontsales_ordersorder_number)
  * [POST `/stores/[store_front]/sales_orders/[order_number]/pull`](#post-storesstore_frontsales_ordersorder_nmberpull)
+ * GET `/stores/[store_front]/sales_orders/[order_number]/invoices`
+ * POST `/stores/[store_front]/sales_orders/[order_number]/invoices`
+* `/stores/[store_front]/invoices`. Allows users to access invoices relating to a particular store front.
+ * GET `/stores/[store_front]/invoices/[invoice_number]`
+ * GET `/stores/[store_front]/invoices/[invoice_number].pdf`
 
 ### GET `/stores/[store_front]/sales_orders`
 
