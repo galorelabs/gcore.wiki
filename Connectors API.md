@@ -1,9 +1,10 @@
 # `/connectors`
 Connectors API is used to connect and synchronize with third party systems.
 
-* Retail Pro `/connectors/retailpro`
- * GET /connectors/retailpro/[store_front]
-* Magento `/connectors/magento`
+* `/connectors/awsrpro`(**Retail Pro**) This is connectivity with Retail Pro, a popular desktop-based retail solution. Because of its desktop-based nature, we temporarily place data at Amazon Web Services (AWS), thus the name "AWS-RPro". For this to be used, we need to install the GCore-Retailpro Integration Client (GRIC) at the Retail Pro side. 
+ * GET /connectors/awsrpro/[store_front]
+
+* `/connectors/magento` (**Magento**)
  * GET /connectors/magento/[store_front]/[api]
  * POST /connectors/magento/[store_front]/[api]
  * PUT /connectors/magento/[store_front]/[api]
