@@ -345,3 +345,5 @@ Create sales order.
         "telephone": "87001010"
       }
     ]
+
+ ### POST `/stores/[store_front]/sales_orders/[order_number]/pull`
