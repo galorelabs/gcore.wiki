@@ -346,4 +346,4 @@ Create sales order.
       }
     ]
 
- ### POST `/stores/[store_front]/sales_orders/[order_number]/pull`
+### POST `/stores/[store_front]/sales_orders/[order_number]/pull`
