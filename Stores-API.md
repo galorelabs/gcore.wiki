@@ -347,3 +347,4 @@ Create sales order.
     ]
 
 ### POST `/stores/[store_front]/sales_orders/[order_number]/pull`
+Retrieves an order from the store front to GCore.
