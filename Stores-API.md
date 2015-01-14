@@ -347,4 +347,29 @@ Create sales order.
     ]
 
 ### POST `/stores/[store_front]/sales_orders/[order_number]/pull`
-Retrieves an order from the store front to GCore.
+Retrieves an order from the store front to GCore. Note that the retrieval is done asynchronously, i.e., the request to pull will be placed in a queue until request is serviceable. 
+
+***URL Parameters***
+* ***store_front*** - Store Front ID.
+
+***Body Parameters***
+* ***entity_id*** - An ID in which the order is uniquely identified by the Store Front.
+
+***Request***
+```
+POST /stores/plainsandprints/sales_orders/PP00002071/pull HTTP/1.1
+Host: api.gcore.galoretv.com
+Accept: application/json
+Authorization: AUTHORIZATION_STRING
+
+{"entity_id":"1918"}
+```
+
+***Response***
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-GCore-Version: 0.99
+
+{"message": "Sales order pushed to queue"}
+```
