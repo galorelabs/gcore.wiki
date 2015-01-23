@@ -7,6 +7,7 @@ Internal methods and functionalities to keep GCore running smoothly. Includes sy
 * `/systems/locks`
  * [POST /systems/locks](#post-systemslocks)
  * [DELETE /systems/locks](#delete-systemslocksname)
+* [`/systems/toolbox`](https://github.com/galorelabs/gcore/wiki/Toolbox-API)
 
 ### POST /systems/emails
 Send an email with "gcoreapi@gmail.com" as sender.
