@@ -4,3 +4,5 @@ The Toolbox API is an set of developer-centric tools that aims to solve often-en
 
 * `/systems/toolbox/stores/quantity`
  * PUT `/systems/toolbox/stores/quantity`
+
+### PUT /systems/toolbox/stores/quantity
