@@ -4,6 +4,7 @@
 * [Orders API](https://github.com/galorelabs/gcore/wiki/Orders-API)
 * Inventory API
 * Products API
+* Picklists API
 * [Connectors API](https://github.com/galorelabs/gcore/wiki/Connectors-API)
 * Reports API
 * [Systems API](https://github.com/galorelabs/gcore/wiki/Systems-API)
