@@ -33,10 +33,14 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * GET `/stores/[store_front]/invoices/[invoice_number].pdf`
 
 ### GET `/stores/[store_front]/products/[sku]`
+Gets the simple products for a particular Store.
+
 ***URL Parameters***
 * ***store_front*** - Store Front ID.
+* ***sku*** - SKU of particular item.
 
 ***Query Parameters***
+* ***inventory_type*** - Returns either "virtual" or "physical". If null, then the SKU is physical.
 
 ### GET `/stores/[store_front]/sales_orders`
 
