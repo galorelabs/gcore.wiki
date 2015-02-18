@@ -17,7 +17,7 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
 * `/stores/[store_front]/products`. This is equivalent to the [Products API](#), but with access limited only to the particular store front.
  * GET `/stores/[store_front]/products`
  * POST `/stores/[store_front]/products`
- * GET `/stores/[store_front]/products/[sku]`
+ * [GET `/stores/[store_front]/products/[sku]`](#)
  * PUT `/stores/[store_front]/products/[sku]`
  * DELETE `/stores/[store_front]/catalog_products/[sku]`
 * `/stores/[store_front]/sales_orders`. This is equivalent to the [Orders API](#), but with access limited only to the particular store front.
@@ -31,6 +31,8 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
 * `/stores/[store_front]/invoices`. Allows users to access invoices relating to a particular store front.
  * GET `/stores/[store_front]/invoices/[invoice_number]`
  * GET `/stores/[store_front]/invoices/[invoice_number].pdf`
+
+### GET `/stores/[store_front]/products/[sku]`
 
 ### GET `/stores/[store_front]/sales_orders`
 
