@@ -40,7 +40,7 @@ Gets the simple products for a particular Store.
 * ***sku*** - SKU of particular item.
 
 ***Query Parameters***
-* ***inventory_type*** - Returns either "virtual" or "physical". If null, then the SKU is physical.
+* ***inventory_type*** - Optional. Returns either "virtual" or "physical". If null, then the SKU is physical. 
 
 ### GET `/stores/[store_front]/sales_orders`
 
