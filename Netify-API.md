@@ -5,7 +5,6 @@ Requirements to have your system netified:
 * Your system should have a stable internet connection. It does NOT need a static API to function.
 * System should be able to run Java Virtual Machine 1.8 or higher.
 
-* `/connectors/netify/[store_front]/[subsystem]/[api_url]`
- * POST `/connectors/netify/[store_front]/[subsystem]/request`
- * POST `/connectors/netify/[store_front]/[subsystem]/response`
- * GET `/connectors/netify/[store_front]/[subsystem]/response/[message_id]`
+* POST `/connectors/netify/[store_front]/[subsystem]/request`
+* POST `/connectors/netify/[store_front]/[subsystem]/response`
+* GET `/connectors/netify/[store_front]/[subsystem]/response/[message_id]`
