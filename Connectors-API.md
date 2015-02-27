@@ -12,4 +12,4 @@ Connectors API is used to connect and synchronize with third party systems.
  * PUT `/connectors/magento/[store_front]/[api]`
  * DELETE `/connectors/magento/[store_front]/[api]`
 
-* `/connectors/netify` (**Netify**). See (Netify API)[https://github.com/galorelabs/gcore/wiki/Netify-API] documentation for more details.
+* `/connectors/netify` (**Netify**). See [Netify API](https://github.com/galorelabs/gcore/wiki/Netify-AP) documentation for more details.
