@@ -20,12 +20,7 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * [GET `/stores/[store_front]/products/[sku]`](#get-storesstore_frontproductssku)
  * PUT `/stores/[store_front]/products/[sku]`
  * DELETE `/stores/[store_front]/catalog_products/[sku]`
-* `/stores/[store_front]/sales_orders`. This is equivalent to the [Orders API](#), but with access limited only to the particular store front.
- * [GET `/stores/[store_front]/sales_orders`](#get-storesstore_frontsales_orders)
- * [POST `/stores/[store_front]/sales_orders`](#post-storesstore_frontsales_orders)
- * [GET `/stores/[store_front]/sales_orders/[order_number]`](#get-storesstore_frontsales_ordersorder_number) 
- * [PUT `/stores/[store_front]/sales_orders/[order_number]`](#put-storesstore_frontsales_ordersorder_number)
- * [POST `/stores/[store_front]/sales_orders/[order_number]/pull`](#post-storesstore_frontsales_ordersorder_numberpull)
+* `/stores/[store_front]/sales_orders`. This is equivalent to the [Orders API](#), but with access limited only 
  * GET `/stores/[store_front]/sales_orders/[order_number]/invoices`
  * POST `/stores/[store_front]/sales_orders/[order_number]/invoices`
 * `/stores/[store_front]/invoices`. Allows users to access invoices relating to a particular store front.
