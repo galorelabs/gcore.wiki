@@ -19,14 +19,3 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
 * `/stores/[store_front]/invoices`. Allows users to access invoices relating to a particular store front.
  * GET `/stores/[store_front]/invoices/[invoice_number]`
  * GET `/stores/[store_front]/invoices/[invoice_number].pdf`
-
-### GET `/stores/[store_front]/products/[sku]`
-Gets the simple products for a particular Store.
-
-***URL Parameters***
-* ***store_front*** - Store Front ID.
-* ***sku*** - SKU of particular item.
-
-***Query Parameters***
-* ***limit***
-* ***page***
