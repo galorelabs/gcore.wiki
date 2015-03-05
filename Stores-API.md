@@ -15,11 +15,6 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * DELETE `/stores/[store_front]/catalog_products/[uid]`
  * DELETE `/stores/[store_front]/catalog_products/[mode]?mode=sku`
 * `/stores/[store_front]/products`. See [Stores::Products API](https://github.com/galorelabs/gcore/wiki/Stores::Products-API)
- * GET `/stores/[store_front]/products`
- * POST `/stores/[store_front]/products`
- * [GET `/stores/[store_front]/products/[sku]`](#get-storesstore_frontproductssku)
- * PUT `/stores/[store_front]/products/[sku]`
- * DELETE `/stores/[store_front]/catalog_products/[sku]`
 * `/stores/[store_front]/sales_orders`. See [Stores::SalesOrders API](https://github.com/galorelabs/gcore/wiki/Stores::SalesOrders-API)
 * `/stores/[store_front]/invoices`. Allows users to access invoices relating to a particular store front.
  * GET `/stores/[store_front]/invoices/[invoice_number]`
