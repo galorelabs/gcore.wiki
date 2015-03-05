@@ -20,9 +20,7 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * [GET `/stores/[store_front]/products/[sku]`](#get-storesstore_frontproductssku)
  * PUT `/stores/[store_front]/products/[sku]`
  * DELETE `/stores/[store_front]/catalog_products/[sku]`
-* `/stores/[store_front]/sales_orders`. This is equivalent to the [Orders API](#), but with access limited only 
- * GET `/stores/[store_front]/sales_orders/[order_number]/invoices`
- * POST `/stores/[store_front]/sales_orders/[order_number]/invoices`
+* `/stores/[store_front]/sales_orders`. See [Stores::SalesOrders API](https://github.com/galorelabs/gcore/wiki/Stores::SalesOrders-API)
 * `/stores/[store_front]/invoices`. Allows users to access invoices relating to a particular store front.
  * GET `/stores/[store_front]/invoices/[invoice_number]`
  * GET `/stores/[store_front]/invoices/[invoice_number].pdf`
