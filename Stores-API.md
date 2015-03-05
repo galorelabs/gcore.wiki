@@ -14,7 +14,7 @@ For this to be used properly, you must have a Store Front ID (`store_front`), wh
  * PUT `/stores/[store_front]/catalog_products/[mode]?mode=sku`
  * DELETE `/stores/[store_front]/catalog_products/[uid]`
  * DELETE `/stores/[store_front]/catalog_products/[mode]?mode=sku`
-* `/stores/[store_front]/products`. This is equivalent to the [Products API](#), but with access limited only to the particular store front.
+* `/stores/[store_front]/products`. See [Stores::Products API](https://github.com/galorelabs/gcore/wiki/Stores::Products-API)
  * GET `/stores/[store_front]/products`
  * POST `/stores/[store_front]/products`
  * [GET `/stores/[store_front]/products/[sku]`](#get-storesstore_frontproductssku)
