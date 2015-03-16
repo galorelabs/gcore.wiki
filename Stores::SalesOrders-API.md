@@ -371,8 +371,8 @@ Content-Type: application/json
 X-GCore-Version: 0.99
 
 [
-   {"sku":"CULI03RTIAA-1", "quantity":"12"},
-   {"sku":"CUMA01TZ43Q-1", "quantity":"10"},
-   {"sku":"CUBA01YIXKN-1", "quantity":"5"}
+   {"sku":"CULI03RTIAA-1", "sold":"2"},
+   {"sku":"CUMA01TZ43Q-1", "sold":"0"},
+   {"sku":"CUBA01YIXKN-1", "sold":"1"}
 ]
 ```
