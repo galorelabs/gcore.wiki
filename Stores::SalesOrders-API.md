@@ -351,3 +351,20 @@ X-GCore-Version: 0.99
 ```
 
 ### GET `/stores/[store_front]/sales_orders/item_summary`
+***URL Parameters***
+* ***store_front*** - Store Front ID.
+
+***Request***
+```
+GET /stores/[store_front]/sales_orders/item_summary HTTP/1.1
+Host: api.gcore.galoretv.com
+Accept: application/json
+Authorization: AUTHORIZATION_STRING
+```
+
+***Response***
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+X-GCore-Version: 0.99
+```
