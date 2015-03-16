@@ -349,3 +349,5 @@ X-GCore-Version: 0.99
 
 {"message": "Sales order pushed to queue"}
 ```
+
+### GET `/stores/[store_front]/sales_orders/item_summary`
