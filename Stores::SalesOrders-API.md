@@ -8,6 +8,8 @@
  * [POST `/stores/[store_front]/sales_orders/[order_number]/pull`](#post-storesstore_frontsales_ordersorder_numberpull)
  * GET `/stores/[store_front]/sales_orders/[order_number]/invoices`
  * POST `/stores/[store_front]/sales_orders/[order_number]/invoices`
+* `/stores/[store_front]/sales_orders/item_summary`. Item summary of SKU's ordered for this day.
+ * [GET `/stores/[store_front]/sales_orders/item_summary`](#)  
 
 ### GET `/stores/[store_front]/sales_orders`
 
