@@ -351,7 +351,7 @@ X-GCore-Version: 0.99
 ```
 
 ### GET `/stores/[store_front]/sales_orders/item_summary`
-Gets the quantity per SKU sold for the day.
+Gets the quantity per SKU sold for the day. The time range of a day is 12:00AM to 11:59PM GMT+8.
 
 ***URL Parameters***
 * ***store_front*** - Store Front ID.
