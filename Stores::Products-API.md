@@ -6,6 +6,7 @@
  * [GET `/stores/[store_front]/products/[sku]`](#get-storesstore_frontproductssku)
  * PUT `/stores/[store_front]/products/[sku]`
  * DELETE `/stores/[store_front]/products/[sku]`
+* `/stores/[store_front]/products/skus` - Get a list of all SKU's in the store. Mainly used for indexing and iteration.
  * GET `/stores/[store_front]/products/skus`
 * `/stores/[store_fronts]/products/quantity` - Stock item quantity records for products.
  * PUT `/stores/[store_fronts]/products/quantity?delta=true`
