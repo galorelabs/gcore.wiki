@@ -22,3 +22,6 @@ Gets the simple products for a particular Store.
 ***Query Parameters***
 * ***limit***
 * ***page***
+
+### PUT `/stores/[store_fronts]/products/quantity?delta=true`
+Mass update for `quantity` and `apparent_quantity` fields.
