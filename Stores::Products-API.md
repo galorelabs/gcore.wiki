@@ -24,13 +24,13 @@ Gets the simple products for a particular Store.
 * ***page***
 
 ### PUT `/stores/[store_fronts]/products/quantity?delta=true`
-Mass update for `quantity` and `apparent_quantity` fields. This method is asynchronous, and will just return a Location URL that the client can follow and poll via HEAD or GET to check update progress.
+Mass update for `quantity` and `apparent_quantity` fields. This method is asynchronous, and will return a Location URL that the client can follow and poll via `HEAD` or `GET` to check update progress.
 
 ***URL Parameters***
 * ***store_front*** - Store Front ID.
 
 ***Query Parameters***
-* ***delta*** - If "true", it will cache recent quantity values. On succeeding calls, only those that changed values of either `quantity` and/or `apparent_quantity` will be updated, and the rest of the items will be ignored. Best used for one-way synchronization from an external system to GCore. If not true, then no caching will be done, and all of the items will be updated.
+* ***delta*** - If `true`, it will cache recent quantity values. On succeeding calls, only those that changed values of either `quantity` and/or `apparent_quantity` will be updated, and the rest of the items will be ignored. Best used for one-way synchronization from an external system to GCore. If not `true`, then no caching will be done, and all of the items will be updated.
 
 ***Body Parameters***
 * Body parameters consist of a JSON-encoded array of hashes with the following keys: `sku`, `quantity`, and `apparent_quantity`.
