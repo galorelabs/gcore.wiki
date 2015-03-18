@@ -9,7 +9,7 @@
 * `/stores/[store_front]/products/skus` - Get a list of all SKU's in the store. Mainly used for indexing and iteration.
  * [GET `/stores/[store_front]/products/skus`](#)
 * `/stores/[store_fronts]/products/quantity` - Stock item quantity records for products.
- * [PUT `/stores/[store_fronts]/products/quantity?delta=true`](#)
+ * [PUT `/stores/[store_fronts]/products/quantity?delta=true`](#put-storesstore_frontsproductsquantitydeltatrue)
  * [GET `/stores/[store_fronts]/products/quantity/[batch]`](#)
 
 ### GET `/stores/[store_front]/products/[sku]`
@@ -25,3 +25,9 @@ Gets the simple products for a particular Store.
 
 ### PUT `/stores/[store_fronts]/products/quantity?delta=true`
 Mass update for `quantity` and `apparent_quantity` fields.
+
+***URL Parameters***
+* ***store_front*** - Store Front ID.
+
+***Query Parameters***
+* ***delta*** - If "true", it will cache initial quantity values. On succeeding calls, only those that changed values of either `quantity` and/or `apparent_quantity` will be updated, and the rest of the items will be ignored.
